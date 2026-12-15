@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>bootc</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link rel="icon" type="image/png" href="https://bootc.dev/favicon.ico">
+    
+    <style>
+    :root {
+        /* Primary theme color */
+        --primary-color-h: 288;
+        --primary-color-s: 57%;
+        --primary-color-l: 40%;
+        --primary-color: hsl(var(--primary-color-h), var(--primary-color-s), var(--primary-color-l));
+        --primary-color-10: hsl(var(--primary-color-h), var(--primary-color-s), calc(var(--primary-color-l) + 10%));
+        --primary-color-20: hsl(var(--primary-color-h), var(--primary-color-s), calc(var(--primary-color-l) + 20%));
+        --primary-color-30: hsl(var(--primary-color-h), var(--primary-color-s), calc(var(--primary-color-l) + 30%));
+        --primary-color-40: hsl(var(--primary-color-h), var(--primary-color-s), calc(var(--primary-color-l) + 40%));
+        --primary-color-50: hsl(var(--primary-color-h), var(--primary-color-s), calc(var(--primary-color-l) + 50%));
+        --primary-color-60: hsl(var(--primary-color-h), var(--primary-color-s), calc(var(--primary-color-l) + 60%));
+        --primary-color-70: hsl(var(--primary-color-h), var(--primary-color-s), calc(var(--primary-color-l) + 70%));
+        --primary-color-80: hsl(var(--primary-color-h), var(--primary-color-s), calc(var(--primary-color-l) + 80%));
+        --primary-color-90: hsl(var(--primary-color-h), var(--primary-color-s), calc(var(--primary-color-l) + 90%));
+        /* Primary theme text color */
+        --primary-text-color: #000000;
+        --primary-text-color-over: #fcfaf6;
+        /* Primary theme link color */
+        --primary-link-color: #892ca0;
+        /* Secondary color: the background body color */
+        --secondary-color: #fcfaf6;
+        --secondary-text-color: #303030;
+        /* Highlight text color of table of content */
+        --toc-highlight-text-color: #892ca0;
+        --toc-background-color: white;
+        --code-color: #4a4a4a;
+        --code-background-color: white;
+        --shadow-color: #ddd;
+        /* Font used for headers (h1 & h2) */
+        --header-font-family: "Red Hat Display", sans-serif;
+        /* Font used for text */
+        --text-font-family: "Red Hat Text", sans-serif;
+    }
+    .zola-anchor {
+        margin-left: -2rem;
+        margin-right: .75rem;
+    }
+</style>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Red+Hat+Mono:ital,wght@0,300..700;1,300..700&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/normalize.css">
+    <link rel="stylesheet" href="https://bootc.dev/juice.css">
+    
+    
+</head>
+
+<body>
+    
+<header class="box-shadow">
+    
+
+<a href="https://bootc.dev/">
+    <div class="logo">
+        <img src="https://bootc.dev/logo.png" alt="logo">
+        bootc
+    </div>
+</a>
+
+<nav>
+    
+    
+    
+    
+    <a class="nav-item subtitle-text" href="/about">About</a>
+    
+    
+    
+    <a class="nav-item subtitle-text external" href="https://bootc-dev.github.io/bootc/">Docs</a>
+    
+    
+    
+    <a class="nav-item subtitle-text" href="/blog">Blog</a>
+    
+    
+    
+    <a class="nav-item subtitle-text external" href="https://github.com/bootc-dev/bootc">GitHub</a>
+    
+    
+    
+</nav>
+
+</header>
+
+
+    <main>
+        
+        
+        
+        
+        
+        <div class="toc">
+            <div class="toc-sticky">
+                
+                <div class="toc-item">
+                    <a class="subtext" href="https://bootc.dev/blog/2026-dec-11-introducing-bootc-operator/#introducing-bootc-operator-declarative-os-management-for-kubernetes-nodes">Introducing bootc-operator: declarative OS management for Kubernetes nodes</a>
+                </div>
+                
+                
+                <div class="toc-item-child">
+                    <a class="subtext" href="https://bootc.dev/blog/2026-dec-11-introducing-bootc-operator/#why-bootc-operator"><small>- Why bootc-operator?</small></a>
+                </div>
+                
+                <div class="toc-item-child">
+                    <a class="subtext" href="https://bootc.dev/blog/2026-dec-11-introducing-bootc-operator/#what-bootc-operator-does"><small>- What bootc-operator does</small></a>
+                </div>
+                
+                <div class="toc-item-child">
+                    <a class="subtext" href="https://bootc.dev/blog/2026-dec-11-introducing-bootc-operator/#what-comes-next"><small>- What comes next</small></a>
+                </div>
+                
+                <div class="toc-item-child">
+                    <a class="subtext" href="https://bootc.dev/blog/2026-dec-11-introducing-bootc-operator/#how-to-contribute"><small>- How to contribute</small></a>
+                </div>
+                
+                
+                
+            </div>
+        </div>
+        
+        
+
+        <div class="content text">
+            
+<div class="heading-text"></div>
+<div class="blog-meta">
+    <span class="blog-date">December 11, 2026</span>
+    
+    <span class="blog-author"> by 
+
+<span itemprop="author" itemscope itemtype="http://schema.org/Person">
+<span itemprop="name">Clement Verna</span>
+</span>
+
+</span>
+    
+</div>
+<h1 id="introducing-bootc-operator-declarative-os-management-for-kubernetes-nodes">Introducing bootc-operator: declarative OS management for Kubernetes nodes</h1>
+<p>You deploy applications on Kubernetes by pushing an OCI container image to a registry, updating a manifest, and letting a controller converge the cluster. The operating system running underneath those pods lives outside that loop on most clusters. Teams patch hosts with configuration management scripts, rebuild VM fleets on each release, or tie themselves to a distribution-specific control plane.</p>
+<p><a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc">bootc</a> changes the host side of that equation by packaging a complete Linux operating system as an OCI container image and applying updates in place. <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc-operator">bootc-operator</a> brings that capability into the Kubernetes control plane. You declare the target OS image for a set of nodes in a Custom Resource, and the operator stages images, drains workloads, and coordinates reboots across the cluster.</p>
+<h2 id="why-bootc-operator">Why bootc-operator?</h2>
+<p>Kubernetes node operating systems need transactional updates, predictable rollbacks, and health-gated rollouts. <code>bootc</code> gives any Linux distribution a uniform interface for image-based host management (<code>bootc switch</code>, <code>bootc status</code>, soft-reboot). Keeping that interface consistent across distributions means one Kubernetes operator can manage Fedora, CentOS Stream, RHEL, or any other bootc-based node image on vanilla Kubernetes.</p>
+<p>Building an operator around bootc also feeds requirements back into bootc itself. Features that matter for cluster nodes, including locked staging, progress reporting, soft-reboot, config overlays, and sysexts, benefit bootc users inside and outside Kubernetes.</p>
+<h2 id="what-bootc-operator-does">What bootc-operator does</h2>
+<p>Two binaries ship in one container image: a <strong>controller</strong> (<code>Deployment</code>) and a <strong>daemon</strong> (<code>DaemonSet</code>).</p>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="plain"><span class="giallo-l"><span>                    BootcNodePool (user-created)</span></span>
+<span class="giallo-l"><span>                           │</span></span>
+<span class="giallo-l"><span>                           ▼</span></span>
+<span class="giallo-l"><span>                  ┌─────────────────┐</span></span>
+<span class="giallo-l"><span>                  │   Controller    │</span></span>
+<span class="giallo-l"><span>                  │  (Deployment)   │</span></span>
+<span class="giallo-l"><span>                  └────────┬────────┘</span></span>
+<span class="giallo-l"><span>                           │ writes BootcNode.spec</span></span>
+<span class="giallo-l"><span>                           ▼</span></span>
+<span class="giallo-l"><span>                  BootcNode.spec ──────► BootcNode.status</span></span>
+<span class="giallo-l"><span>                  (desired state)        (observed state)</span></span>
+<span class="giallo-l"><span>                           │                    ▲</span></span>
+<span class="giallo-l"><span>                           ▼                    │</span></span>
+<span class="giallo-l"><span>                  ┌─────────────────┐           │</span></span>
+<span class="giallo-l"><span>                  │     Daemon      ├───────────┘</span></span>
+<span class="giallo-l"><span>                  │  (DaemonSet)    │  writes status</span></span>
+<span class="giallo-l"><span>                  │   per node      │</span></span>
+<span class="giallo-l"><span>                  └─────────────────┘</span></span></code></pre>
+<p>The controller and daemon exchange state through per-node <code>BootcNode</code> resources:</p>
+<ol>
+<li><strong>You create a <code>BootcNodePool</code></strong> that selects nodes by Kubernetes labels and specifies the target OCI image.</li>
+<li><strong>The controller</strong> resolves image tags to digests, labels matching nodes with <code>bootc.dev/managed</code>, creates one <code>BootcNode</code> per node, and writes the desired state into <code>BootcNode.spec</code>.</li>
+<li><strong>The daemon</strong> schedules onto labeled nodes, watches its single <code>BootcNode</code> object to keep API server load low, runs <code>bootc</code> commands in the host mount namespace via <code>nsenter</code>, and writes observed host state into <code>BootcNode.status</code>.</li>
+</ol>
+<p>Installing the operator leaves your nodes untouched until you create a <code>BootcNodePool</code>. You can install a pre-release via the published OCI Helm chart or the release <code>install.yaml</code> manifest from <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc-operator/releases">GitHub Releases</a>:</p>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="shellscript"><span class="giallo-l"><span style="color: #6F42C1;">helm</span><span style="color: #032F62;"> install bootc-operator oci://ghcr.io/bootc-dev/bootc-operator/charts/bootc-operator</span><span style="color: #005CC5;"> \</span></span>
+<span class="giallo-l"><span style="color: #005CC5;">  --create-namespace --namespace</span><span style="color: #032F62;"> bootc-operator</span></span></code></pre>
+<p>On clusters enforcing Pod Security Admission, exempt the <code>bootc-operator</code> namespace for the <code>privileged</code> level so the node daemon can run <code>bootc</code> on the host.</p>
+<h3 id="declaring-a-node-pool">Declaring a node pool</h3>
+<p>A <code>BootcNodePool</code> defines node membership, the desired OS image, and rollout controls:</p>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="yaml"><span class="giallo-l"><span style="color: #22863A;">apiVersion</span><span>:</span><span style="color: #032F62;"> node.bootc.dev/v1alpha1</span></span>
+<span class="giallo-l"><span style="color: #22863A;">kind</span><span>:</span><span style="color: #032F62;"> BootcNodePool</span></span>
+<span class="giallo-l"><span style="color: #22863A;">metadata</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #22863A;">  name</span><span>:</span><span style="color: #032F62;"> workers</span></span>
+<span class="giallo-l"><span style="color: #22863A;">spec</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #22863A;">  nodeSelector</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #22863A;">    matchLabels</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #22863A;">      node-role.kubernetes.io/worker</span><span>:</span><span style="color: #032F62;"> &quot;&quot;</span></span>
+<span class="giallo-l"><span style="color: #22863A;">  image</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #22863A;">    ref</span><span>:</span><span style="color: #032F62;"> quay.io/example/myos@sha256:abc123...</span></span>
+<span class="giallo-l"><span style="color: #22863A;">  rollout</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #22863A;">    maxUnavailable</span><span>:</span><span style="color: #005CC5;"> 1</span></span>
+<span class="giallo-l"><span style="color: #22863A;">  disruption</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #22863A;">    rebootPolicy</span><span>:</span><span style="color: #032F62;"> AllowSoftReboot</span></span></code></pre>
+<p>You can pin <code>spec.image.ref</code> to an immutable digest or track a mutable tag. With a tag reference, the controller polls the registry on an interval and starts a rollout after the resolved digest changes. Each Kubernetes node belongs to at most one pool; overlapping selectors mark the conflicting pools <code>Degraded</code> with reason <code>NodeConflict</code> rather than picking a winner.</p>
+<h3 id="how-a-rollout-progresses">How a rollout progresses</h3>
+<p>The operator separates image download from node disruption:</p>
+<ol>
+<li><strong>Non-disruptive staging.</strong> Once <code>targetDigest</code> changes, the controller updates <code>spec.desiredImage</code> across the pool's <code>BootcNode</code> objects. Each daemon pulls and stages the new image with <code>bootc switch</code> inside a transient systemd unit while workloads keep running.</li>
+<li><strong>Reboot slot assignment.</strong> The pool maintains <code>maxUnavailable</code> reboot slots (an integer or percentage, defaulting to <code>1</code>). The controller picks a staged, healthy node, marks its slot with an annotation, cordons the Kubernetes <code>Node</code>, and drains workloads.</li>
+<li><strong>Reboot or soft-reboot.</strong> After drain finishes, the controller sets <code>desiredImageState: Booted</code> on the <code>BootcNode</code>. The daemon reboots the host into the staged image. Setting <code>rebootPolicy: AllowSoftReboot</code> lets bootc run a userspace restart when the update supports it, falling back to a full reboot for kernel changes.</li>
+<li><strong>Health verification and safety halt.</strong> After the node returns, the daemon reads <code>bootc status --json</code> and updates <code>BootcNode.status</code>. The controller holds the reboot slot until the node runs the target digest and reports <code>Ready</code>, then restores the node's prior cordon state and frees the slot for the next candidate. If two or more nodes occupying reboot slots become <code>Degraded</code> or stay <code>NotReady</code>, the controller halts the rollout (<code>RolloutHalted</code>) to stop a bad image from taking down the pool.</li>
+</ol>
+<p>You can track progress with <code>kubectl get bootcnodepool workers</code> (which displays <code>Nodes</code>, <code>Updated</code>, <code>Updating</code>, and <code>Degraded</code> counts alongside <code>UpToDate</code> and <code>Degraded</code> conditions) and inspect per-node booted, staged, and rollback entries on <code>BootcNode</code> resources. Setting <code>spec.rollout.paused: true</code> lets active staging finish while blocking new reboots. Rolling back points <code>spec.image.ref</code> at the previous digest; nodes running that image stay idle, while updated nodes cycle back through staging and reboot.</p>
+<h3 id="what-works-today">What works today</h3>
+<p>The <code>v0.2.x</code> pre-releases cover the core rollout lifecycle, private pull secrets, soft-reboot, and observability. Additional operational features have landed on <code>main</code> for the next release:</p>
+<ul>
+<li><strong>Private registry pull secrets:</strong> Reference a <code>dockerconfigjson</code> Secret in <code>spec.pullSecretRef</code>. The controller authenticates registry tag lookups, while the daemon writes credentials to <code>/run/ostree/auth.json</code> in tmpfs (keeping <code>/etc</code> clean across reboots) and updates nodes after Secret rotation. On <code>main</code>, the controller aggregates pull secrets into a mounted Secret so the daemon needs no Secret RBAC.</li>
+<li><strong>Observability:</strong> The daemon watches <code>/proc/1/root/ostree/bootc</code> with <code>fsnotify</code> so external <code>bootc</code> state changes appear without waiting for a poll timer, and the controller emits Kubernetes Events for rollout milestones.</li>
+<li><strong>Operator configuration (<code>main</code>):</strong> A cluster-scoped <code>BootcOperatorConfig</code> resource lets administrators tune tag resolution periods, status poll fallbacks, insecure registry flags, and allowed pull-secret namespaces separate from installation manifests.</li>
+<li><strong><a class="external" rel="noopener noreferrer external" target="_blank" href="https://karpenter.sh/">Karpenter</a> coordination and startup taints (<code>main</code>):</strong> On Karpenter-managed nodes, the controller checks for active disruption signals before draining and sets temporary <code>karpenter.sh/do-not-repair</code> and <code>karpenter.sh/do-not-disrupt</code> annotations while a node holds a reboot slot. For any node lifecycle manager, applying the <code>bootc.dev/os-not-ready:NoSchedule</code> taint to fresh nodes holds normal workloads back until <code>bootc-operator</code> verifies the target OS image and removes the taint.</li>
+</ul>
+<h2 id="what-comes-next">What comes next</h2>
+<p><code>bootc-operator</code> is in early development (<code>v1alpha1</code> APIs may change) with active work across the <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc-operator/blob/main/ROADMAP.md">roadmap</a>:</p>
+<ul>
+<li><strong>ARM (<code>arm64</code>) support:</strong> Today's published operator images target <code>amd64</code> only. Multi-architecture <code>arm64</code> images and testing will allow <code>bootc-operator</code> to manage <code>arm64</code> and mixed-architecture clusters.</li>
+<li><strong>Rollout controls and safety:</strong> maintenance windows, phased staging, cross-pool rollout ordering (such as updating workers before control-plane nodes), and automatic rollback on unhealthy boots.</li>
+<li><strong>Security and host features:</strong> image signature verification, transient <code>/etc</code> and <code>/var</code>, dynamic config overlays, sysexts, and pull-through image caching.</li>
+<li><strong>Operations and ecosystem:</strong> Prometheus metrics, download progress reporting from bootc's progress API, and Cluster API integration hooks.</li>
+</ul>
+<h2 id="how-to-contribute">How to contribute</h2>
+<p>With the project at <code>v1alpha1</code>, early feedback shapes both the CRD design and the roadmap. Maintainers welcome contributions across testing, documentation, design reviews, and Go code.</p>
+<h3 id="try-it-out-with-bink-and-file-issues">Try it out with bink and file issues</h3>
+<p>You do not need cloud VMs, bare-metal servers, or Go code to test <code>bootc-operator</code> and contribute feedback. <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bink">bink</a> creates lightweight, unprivileged Kubernetes clusters backed by real <code>bootc</code> nodes using Podman, complete with a local OCI registry for OS images.</p>
+<p>After installing <code>bink</code> (or running it from its container image <code>ghcr.io/bootc-dev/bink/bink:latest</code>), you can spin up a multi-node <code>bootc</code> cluster, export <code>KUBECONFIG</code>, and add a worker node:</p>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="shellscript"><span class="giallo-l"><span style="color: #6F42C1;">bink</span><span style="color: #032F62;"> cluster start</span></span>
+<span class="giallo-l"><span style="color: #005CC5;">eval</span><span> $(</span><span style="color: #6F42C1;">bink</span><span style="color: #032F62;"> api expose</span><span>)</span></span>
+<span class="giallo-l"><span style="color: #6F42C1;">bink</span><span style="color: #032F62;"> node add node2</span></span></code></pre>
+<p>From there, install <code>bootc-operator</code> with Helm, apply a <code>BootcNodePool</code> to run through an upgrade or rollback, and report bugs or API friction on <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc-operator/issues">GitHub Issues</a>. Real-world cluster topologies (private registries, custom node taints, Karpenter pools, mixed OS images) surface edge cases faster than synthetic tests.</p>
+<h3 id="pick-an-issue-and-open-a-pr">Pick an issue and open a PR</h3>
+<ol>
+<li>Browse open issues in <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc-operator/issues">bootc-dev/bootc-operator</a>, including the <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc-operator/issues?q=is%3Aissue+state%3Aopen+label%3A%22good+first+issue%22"><code>good first issue</code></a> label and the items in <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc-operator/blob/main/ROADMAP.md">ROADMAP.md</a>.</li>
+<li>Read the <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc-operator/blob/main/docs/design/ARCHITECTURE.md">Architecture guide</a> and <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc-operator/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> for local development setup, testing instructions, and coding conventions. For large changes, open an issue first to align on the design with maintainers.</li>
+</ol>
+<h3 id="join-the-community">Join the community</h3>
+<ul>
+<li><strong>Discussions:</strong> Ask questions and propose ideas in <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc/discussions">bootc Discussions</a>.</li>
+<li><strong>Issues and PRs:</strong> Track bugs and features in <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/bootc-operator">bootc-dev/bootc-operator</a>.</li>
+<li><strong>Developer meetings:</strong> Join the weekly bootc development and community calls on the <a class="external" rel="noopener noreferrer external" target="_blank" href="https://zoom-lfx.platform.linuxfoundation.org/meetings/bootc?view=week">bootc LFX meeting calendar</a> (governance details live in <a class="external" rel="noopener noreferrer external" target="_blank" href="https://github.com/bootc-dev/community/blob/main/GOVERNANCE.md">bootc-dev/community</a>).</li>
+</ul>
+
+
+        </div>
+
+        
+        <div class="sidebar">
+        </div>
+        
+    </main>
+
+    
+    <footer>
+        <p class="subtext">We are a Cloud Native Computing Foundation sandbox project.</p>
+        <p><a href="https://cncf.io"><img src="https://bootc.dev/img/cncf-color-bg.svg" height="75px" alt="CNCF logo"></a></p>
+        <p class="subtext">
+            bootc, originally created by Red Hat and donated to open source with ❤<br/>
+            Copyright © bootc, a Series of LF Projects, LLC<br/>
+            For website terms of use, trademark policy and other project policies please see <a href="https://lfprojects.org/policies/">lfprojects.org/policies/</a>.
+        </p>
+    </footer>
+    
+</body>
+<script>
+    const scrollHandler = entries => {
+        // Find the first entry which intersecting and ratio > 0.9 to highlight.
+        let entry = entries.find(entry => {
+            return entry.isIntersecting && entry.intersectionRatio > 0.9;
+        });
+        if (!entry) return;
+
+        document.querySelectorAll(".toc a").forEach((item) => {
+            item.classList.remove("active");
+        });
+
+        // let url = new URL(`#${entry.target.id}`);
+        let link = document.querySelector(`.toc a[href$="${decodeURIComponent(`#${entry.target.id}`)}"]`)
+        if (link) {
+            link.classList.add("active");
+            link.scrollIntoView({ behavior: "auto", block: "nearest" });
+        }
+    };
+    // Set -100px root margin to improve highlight experience.
+    const observer = new IntersectionObserver(scrollHandler, { threshold: 1 });
+    let items = document.querySelectorAll('h1,h2,h3,h4,h5,h6');
+    items.forEach(item => observer.observe(item));
+</script>
+
+</html>
