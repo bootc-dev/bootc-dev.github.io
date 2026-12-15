@@ -78,3 +78,6 @@ name = "John Eckersberg"
 
 [extra.authors.cgwalters]
 name = "Colin Walters"
+
+[extra.authors.cverna]
+name = "Clement Verna"
